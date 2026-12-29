@@ -1,0 +1,98 @@
+{
+ "name": "f1-brands-hatch",
+ "track": "BrandsHatch",
+ "cars": [
+  "f1"
+ ],
+ "look": "day",
+ "dur": 58.4,
+ "t0": 0,
+ "hud": "onboard",
+ "map": [
+  150,
+  600,
+  170
+ ],
+ "runners": [
+  {
+   "car": "f1",
+   "livery": "ghost",
+   "color": "#ff7a1a"
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "cam": "onboard"
+  }
+ ],
+ "captions": [
+  {
+   "at": 0,
+   "to": 2.6,
+   "lines": [
+    "F1 hasn't raced here",
+    "since *1986*"
+   ],
+   "y": 340
+  },
+  {
+   "at": 7.8,
+   "to": 10.4,
+   "lines": [
+    "Druids",
+    "*80* km/h"
+   ],
+   "y": 350,
+   "z": 70
+  },
+  {
+   "at": 19.7,
+   "to": 22.3,
+   "lines": [
+    "Surtees",
+    "*140* km/h"
+   ],
+   "y": 350,
+   "z": 70
+  },
+  {
+   "at": 30.4,
+   "to": 33.0,
+   "lines": [
+    "Hawthorn",
+    "*262* km/h"
+   ],
+   "y": 350,
+   "z": 70
+  },
+  {
+   "at": 44.2,
+   "to": 46.8,
+   "lines": [
+    "Stirlings",
+    "*118* km/h"
+   ],
+   "y": 350,
+   "z": 70
+  },
+  {
+   "at": 54.6,
+   "to": 58.4,
+   "lines": [
+    "Simulated lap",
+    "*0:58.4*"
+   ],
+   "y": 350
+  }
+ ],
+ "bpm": 126,
+ "hud2": [
+  {
+   "k": "clock",
+   "at": 0,
+   "to": 59,
+   "y": 215
+  }
+ ]
+}

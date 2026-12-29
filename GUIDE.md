@@ -1,0 +1,19 @@
+# Ghost Lap: how to make a video
+Setup once per session (three.js, esbuild):
+    mkdir -p ~/work && cd ~/work && npm init -y && npm i three@0.188 esbuild
+    pip install --break-system-packages numpy scipy soundfile playwright
+Per video, from this folder:
+    videos/<slug>/video.json                         write it, copying the shape of the three examples
+    python3 prep.py videos/<slug>                    simulates the laps, prints lap times and limits
+    python3 render.py videos/<slug> ~/work --stills 0,3,6,9    look at build/sheet.jpg BEFORE the full render
+    python3 render.py videos/<slug> ~/work --part 0/2 &  python3 render.py videos/<slug> ~/work --part 1/2 ; wait
+    python3 sound.py videos/<slug>                   engine sound, beat, joins the parts, writes the mp4
+About 1.8 s per frame and per process, 2 processes at once: 28 s of video is about 13 minutes.
+
+video.json: track (csv name in data/ or id in f1-circuits.geojson: pt-1972 Estoril, pt-2008 Portimao, tr-2005 Istanbul, za-1961 Kyalami, us-1956 Watkins Glen, it-1914 Mugello, be-1925 Spa...), cars (f1, nodf, gt3, road in track.py; add variants there), look (day, sunset, overcast; add new ones in world.js), dur, t0 (race time at the first frame), hud (onboard, duel or empty), map [x,y,size], pass (sideways metres when two cars meet), runners, shots, captions, hud2 (gap, clock).
+shots: cam onboard, chase, front, side, heli, trackside; follow = runner index; t = race time; sync = metres where both cars are level.
+Known limits: flat map; the csv tracks are finer than the geojson ones, so check very slow corners (Norisring hairpin is too slow); a road car needs its own model (only the single-seater and the GT exist).
+Captions: 23 characters a line, y 330 to 460. Keep the bottom 380 px and the right 120 px free of anything important.
+Never draw real teams, sponsors, liveries, helmets, drivers, the F1 logo or race footage.
+Every number on screen comes from prep.py output; historical facts are checked on the web first.
+Vary the format, the look, the liveries, the cameras, the hook and the beat: no two videos of the same day alike.

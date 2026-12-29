@@ -1,0 +1,106 @@
+{
+ "name": "f1-vs-gt3-head-start",
+ "track": "Monza",
+ "cars": [
+  "f1",
+  "gt3"
+ ],
+ "look": "sunset",
+ "dur": 28.6,
+ "t0": 78.4,
+ "hud": "",
+ "pass": 1.55,
+ "map": [
+  150,
+  760,
+  190
+ ],
+ "bpm": 132,
+ "runners": [
+  {
+   "car": "f1",
+   "livery": "ghost",
+   "delay": 25,
+   "color": "#ff7a1a"
+  },
+  {
+   "car": "gt3",
+   "kind": "gt",
+   "livery": "gt",
+   "color": "#3b82f6"
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "cam": "chase",
+   "follow": 1
+  },
+  {
+   "at": 3.6,
+   "cam": "onboard"
+  },
+  {
+   "at": 8,
+   "cam": "heli",
+   "follow": 1,
+   "y": 9,
+   "z": -15,
+   "x": 4,
+   "ahead": 14
+  },
+  {
+   "at": 11,
+   "cam": "front",
+   "follow": 1,
+   "x": 2.6,
+   "y": 1.5,
+   "z": 8,
+   "fov": 48
+  },
+  {
+   "at": 13.6,
+   "cam": "onboard"
+  },
+  {
+   "at": 21.0,
+   "cam": "chase",
+   "z": -6.5,
+   "y": 1.7
+  }
+ ],
+ "hud2": [
+  {
+   "k": "gap",
+   "at": 3.6,
+   "to": 20.8,
+   "y": 600
+  }
+ ],
+ "captions": [
+  {
+   "at": 0,
+   "to": 3.5,
+   "lines": [
+    "GT3 gets a *25 second*",
+    "head start"
+   ]
+  },
+  {
+   "at": 3.7,
+   "to": 7.8,
+   "lines": [
+    "Can F1 catch it",
+    "in *one lap*?"
+   ]
+  },
+  {
+   "at": 25.25,
+   "to": 28.6,
+   "lines": [
+    "F1 wins by",
+    "*2.4 seconds*"
+   ]
+  }
+ ]
+}

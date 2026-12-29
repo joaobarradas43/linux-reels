@@ -1,0 +1,114 @@
+{
+ "name": "f1-without-downforce",
+ "track": "Silverstone",
+ "cars": [
+  "f1",
+  "nodf"
+ ],
+ "look": "overcast",
+ "dur": 26.6,
+ "t0": 0,
+ "hud": "duel",
+ "duelY": 545,
+ "bpm": 124,
+ "runners": [
+  {
+   "car": "f1",
+   "livery": "mint",
+   "color": "#19c3c3",
+   "label": "DOWNFORCE ON"
+  },
+  {
+   "car": "nodf",
+   "ghost": "#ff4d2e",
+   "color": "#ff5a3a",
+   "livery": "mint",
+   "label": "DOWNFORCE OFF"
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "cam": "chase",
+   "t": 44.3,
+   "sync": 3070,
+   "y": 2.6,
+   "z": -8
+  },
+  {
+   "at": 8.4,
+   "cam": "heli",
+   "t": 53.0,
+   "sync": 3800,
+   "y": 13,
+   "z": -19,
+   "x": 5
+  },
+  {
+   "at": 15.6,
+   "cam": "chase",
+   "follow": 1,
+   "t": 68.2,
+   "sync": 4990,
+   "y": 2.6,
+   "z": -8.5
+  },
+  {
+   "at": 22,
+   "cam": "front",
+   "t": 60.5,
+   "sync": 4000,
+   "x": 2.2,
+   "y": 1.0,
+   "z": 6.2
+  }
+ ],
+ "captions": [
+  {
+   "at": 0,
+   "to": 3.4,
+   "lines": [
+    "Same F1 car.",
+    "*Zero downforce.*"
+   ]
+  },
+  {
+   "at": 3.8,
+   "to": 8.2,
+   "lines": [
+    "At top speed the air pushes",
+    "down with *2 tonnes*"
+   ],
+   "z": 66
+  },
+  {
+   "at": 8.6,
+   "to": 15.4,
+   "lines": [
+    "Take it away and",
+    "corners get *slow*"
+   ]
+  },
+  {
+   "at": 15.9,
+   "to": 21.8,
+   "lines": [
+    "It brakes *earlier*",
+    "and turns slower"
+   ]
+  },
+  {
+   "at": 22.2,
+   "to": 26.6,
+   "lines": [
+    "Lost in one lap:",
+    "*26 seconds*"
+   ]
+  }
+ ],
+ "lookTweak": {
+  "gantries": [
+   0.12
+  ]
+ }
+}
