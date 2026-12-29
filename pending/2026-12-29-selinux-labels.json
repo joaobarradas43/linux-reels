@@ -1,7 +1,0 @@
-{
- "topic": "selinux labels",
- "title": "SELinux blocked your site? Don't turn it off",
- "file": "2026-12-29-selinux-labels.mp4",
- "url": "https://raw.githubusercontent.com/joaobarradas43/linux-reels/media-tarde/2026-12-29-selinux-labels.mp4",
- "description": "Your web server just got hacked. With SELinux off, the attacker can open every file that account can open.\n\nWith SELinux on, every process and every file has a label. The web server fits the web files, not the database.\n\nSo when SELinux blocks your site, don't turn it off. Often a file just has the wrong label.\n\nFind the denial:\nsudo ausearch -m AVC -ts recent\n\nPreview the fix first, without changing anything:\nsudo restorecon -Rnv /var/www/html\n\nThen put the label back:\nsudo restorecon -Rv /var/www/html\n\n#linux #cybersecurity #selinux #sysadmin #homelab"
-}

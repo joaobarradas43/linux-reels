@@ -1,7 +1,7 @@
 date,topic,title,youtube_url,publish_at
 2026-12-29,ssh keys instead of passwords,Stop bots from guessing your server password,https://www.youtube.com/watch?v=MFMdE2eiH2A,2026-12-29
 2026-12-29,open ports with ss -tulpn,There's an open door on your server,https://www.youtube.com/watch?v=1lI-lsQntA8,2026-12-29 12:45
-2026-12-29,chmod 777 and why it is a bad idea,chmod 777 fixes it. That's the problem.,https://www.youtube.com/watch?v=RzvM1k-f5WU,2026-12-29 15:30
+2026-12-29,chmod 777 and why it is a bad idea,chmod 777 fixes it. That's the problem.,https://www.youtube.com/watch?v=RzvM1k-f5WU,2026-12-29 16:00
 2026-12-29,what fail2ban does,Your server's night guard: fail2ban,https://www.youtube.com/watch?v=V52QQXvOAGU,2026-12-29 18:30
 2026-12-29,sudo instead of root,Stop working as root. Use sudo instead,https://www.youtube.com/watch?v=0eYMT5HWSPQ,2026-12-29 21:30
-2026-12-29,selinux labels,SELinux blocked your site? Don't turn it off,,pending
+2026-12-29,selinux labels,SELinux blocked your site? Don't turn it off,https://www.youtube.com/watch?v=xk-kPV2MAQw,2026-12-29 14:45
