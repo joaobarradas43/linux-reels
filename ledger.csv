@@ -4,4 +4,4 @@ date,topic,title,youtube_url,publish_at
 2026-12-29,chmod 777 and why it is a bad idea,chmod 777 fixes it. That's the problem.,https://www.youtube.com/watch?v=RzvM1k-f5WU,2026-12-29 15:30
 2026-12-29,what fail2ban does,Your server's night guard: fail2ban,https://www.youtube.com/watch?v=V52QQXvOAGU,2026-12-29 18:30
 2026-12-29,sudo instead of root,Stop working as root. Use sudo instead,https://www.youtube.com/watch?v=0eYMT5HWSPQ,2026-12-29 21:30
-2026-12-29,selinux labels,SELinux blocked your site? Don't turn it off,,not uploaded (Windsor daily limit)
+2026-12-29,selinux labels,SELinux blocked your site? Don't turn it off,,pending
