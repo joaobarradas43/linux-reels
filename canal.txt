@@ -1,5 +1,5 @@
 NOME: Ghost Lap
-IDENTIFICADOR: @ghost.lap
+IDENTIFICADOR: @ghostlapsim
 
 DESCRICAO:
 What if an F1 car raced where it never does?

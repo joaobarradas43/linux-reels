@@ -17,3 +17,10 @@ Captions: 23 characters a line, y 330 to 460. Keep the bottom 380 px and the rig
 Never draw real teams, sponsors, liveries, helmets, drivers, the F1 logo or race footage.
 Every number on screen comes from prep.py output; historical facts are checked on the web first.
 Vary the format, the look, the liveries, the cameras, the hook and the beat: no two videos of the same day alike.
+
+# Publishing notes (YouTube Studio)
+Channel: Ghost Lap, handle @ghostlapsim (NOT @ghost.lap, which was taken), ID UCnSXaiSFEIvFhsVU9P7Fsgg.
+https://studio.youtube.com/channel/UCnSXaiSFEIvFhsVU9P7Fsgg/videos/upload?d=ud
+If the page says "nao tem autorizacao": Mudar de conta, pick Ghost Lap, then open the address again.
+Time field in Agendar: cmd+a does not select there. Click once, End, Backspace x8, type HH:MM, Return, then check the screenshot.
+Date field opens on tomorrow: click it and pick today.
