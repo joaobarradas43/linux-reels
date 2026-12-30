@@ -1,0 +1,7 @@
+{
+ "topic": "hash is not encryption",
+ "title": "Your password should not be encrypted",
+ "file": "2026-12-30-hash-not-encryption.mp4",
+ "url": "https://raw.githubusercontent.com/joaobarradas43/linux-reels/media/2026-12-30-hash-not-encryption.mp4",
+ "description": "If a site only encrypts your password, start to worry. Encryption can be undone with the key. A hash is a one-way blender.\n\nTry both on a test file:\nsha256sum notes.txt\ngpg -c notes.txt\ngpg -d notes.txt.gpg\n\nFor stored passwords, use a slow, salted hash such as yescrypt. Plain SHA-256 is too fast, so guessing is cheap.\n\nNote: if you lose the gpg passphrase, you cannot open the encrypted file.\n\n#cybersecurity #linux #passwords #infosec #hashing"
+}
