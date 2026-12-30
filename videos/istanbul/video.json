@@ -1,0 +1,143 @@
+{
+ "name": "f1-istanbul-turn-8",
+ "track": "tr-2005",
+ "cars": [
+  "f1"
+ ],
+ "look": "dawn",
+ "dur": 50.4,
+ "t0": 35.5,
+ "hud": "onboard",
+ "map": [
+  135,
+  640,
+  160
+ ],
+ "bpm": 140,
+ "beat": "break",
+ "root": 36.7,
+ "runners": [
+  {
+   "car": "f1",
+   "livery": "gold",
+   "color": "#f2c14e"
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "cam": "onboard"
+  },
+  {
+   "at": 9.4,
+   "cam": "front",
+   "x": 1.8,
+   "y": 0.9,
+   "z": 8.2,
+   "fov": 48,
+   "plate": 1400
+  },
+  {
+   "at": 13.2,
+   "cam": "onboard"
+  },
+  {
+   "at": 19.6,
+   "cam": "chase",
+   "y": 1.7,
+   "z": -7,
+   "plate": 1400
+  },
+  {
+   "at": 26,
+   "cam": "side",
+   "x": 9,
+   "y": 1.0,
+   "z": 0.3,
+   "fov": 55,
+   "plate": 1400
+  },
+  {
+   "at": 29.4,
+   "cam": "onboard"
+  }
+ ],
+ "hud2": [
+  {
+   "k": "clock",
+   "at": 0,
+   "to": 48.0,
+   "y": 215
+  }
+ ],
+ "captions": [
+  {
+   "at": 0,
+   "to": 2.5,
+   "lines": [
+    "F1 comes back here",
+    "in *2027*"
+   ]
+  },
+  {
+   "at": 2.7,
+   "to": 5.2,
+   "lines": [
+    "Turn 8: one corner,",
+    "*four apexes*"
+   ]
+  },
+  {
+   "at": 5.35,
+   "to": 8.2,
+   "lines": [
+    "Slowest point:",
+    "*275* km/h"
+   ]
+  },
+  {
+   "at": 14.2,
+   "to": 16.8,
+   "lines": [
+    "Turn 9",
+    "*84* km/h"
+   ],
+   "z": 70
+  },
+  {
+   "at": 29.8,
+   "to": 32.3,
+   "lines": [
+    "Flat out",
+    "*348* km/h"
+   ],
+   "z": 70
+  },
+  {
+   "at": 35.7,
+   "to": 38.3,
+   "lines": [
+    "Turn 12",
+    "*68* km/h"
+   ],
+   "z": 70
+  },
+  {
+   "at": 39.5,
+   "to": 42,
+   "lines": [
+    "Turn 14",
+    "*65* km/h"
+   ],
+   "z": 70
+  },
+  {
+   "at": 48.05,
+   "to": 50.4,
+   "lines": [
+    "Simulated lap",
+    "*1:23.5*"
+   ]
+  }
+ ]
+}

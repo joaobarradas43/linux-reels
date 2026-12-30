@@ -93,3 +93,15 @@ export function gtCar(P) {
   const W = []; for (const [x, z, f] of [[.88, 1.38, 1], [-.88, 1.38, 1], [.89, -1.38, 0], [-.89, -1.38, 0]]) { const w = wheel(.35, .3, '#e9e9e9'); w.position.set(x, .35, z); w.front = f; g.add(w); W.push(w); }
   g.tick = (d, st) => W.forEach(w => { w.spin.rotation.x = (d / .35) % 6.28318; if (w.front) w.rotation.y = st; }); return g;
 }
+// A generic five-door hatchback for the road-car duels. No badge, no real model.
+export function roadCar(P) {
+  const g = new THREE.Group(), body = std(P.body, .25, .35), glass = std('#0e141b', .08, .7), dark = std('#15161a', .7), lamp = (c, e) => new THREE.MeshStandardMaterial({ color: c, emissive: c, emissiveIntensity: e });
+  g.add(loft([[2.06, .66, .30, .60, .4], [1.96, .80, .22, .70, .4], [1.55, .87, .18, .84, .4], [.95, .89, .18, .93, .35], [-.4, .89, .18, .95, .35], [-1.5, .88, .20, .96, .35], [-1.98, .82, .28, .94, .4], [-2.08, .74, .36, .86, .4]], body));
+  g.add(loft([[1.02, .70, .86, .94, .5], [.35, .68, .86, 1.34, .4], [-.4, .67, .86, 1.42, .4], [-1.35, .64, .86, 1.36, .4], [-1.92, .60, .86, 1.00, .5]], glass));
+  g.add(loft([[.26, .60, 1.28, 1.40, .4], [-.4, .61, 1.30, 1.465, .4], [-1.35, .58, 1.26, 1.42, .4], [-1.62, .55, 1.24, 1.34, .4]], body));
+  g.add(rbox(1.16, .03, .2, body, 0, 1.40, -1.66, .01)); g.add(rbox(1.5, .16, .05, dark, 0, .34, -2.07, .02)); g.add(rbox(1.3, .16, .05, dark, 0, .36, 2.05, .02));
+  for (const s of [-1, 1]) { g.add(rod([s * .74, .93, .62], [s * .64, 1.33, .12], .025, body)); g.add(rod([s * .70, .93, -.45], [s * .645, 1.38, -.45], .03, body)); g.add(rod([s * .70, .93, -1.72], [s * .60, 1.33, -1.42], .06, body)); g.add(rbox(.16, .11, .09, body, s * .98, .98, .62, .03)); g.add(rbox(.30, .13, .06, lamp('#ff2a1c', 1.3), s * .60, .78, -2.045, .02)); g.add(rbox(.30, .11, .12, lamp('#fff3d8', 1.2), s * .62, .64, 1.96, .03)); g.add(rbox(.02, .05, 2.6, P.accentMat || std(P.accent, .4), s * .892, .40, -.1, .005)); }
+  const q = decal('GHOST', .52, .12, { fg: '#111', bg: '#f4f4ee' }); q.rotation.y = Math.PI; q.position.set(0, .60, -2.10); g.add(q);
+  const W = []; for (const [x, z, f] of [[.80, 1.30, 1], [-.80, 1.30, 1], [.80, -1.30, 0], [-.80, -1.30, 0]]) { const w = wheel(.325, .22, '#3a3b40'); w.position.set(x, .325, z); w.front = f; g.add(w); W.push(w); }
+  g.tick = (d, st) => W.forEach(w => { w.spin.rotation.x = (d / .325) % 6.28318; if (w.front) w.rotation.y = st; }); return g;
+}

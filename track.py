@@ -11,6 +11,7 @@ CARS = {
  'f1':   dict(m=800,  P=735e3, cda=1.30, cla=5.0, mul=1.98, mux=1.80, tr=.98, gears=8, rpm=11800, idle=7200, vmax=350),
  'nodf': dict(m=800,  P=735e3, cda=1.30, cla=0.0, mul=1.98, mux=1.80, tr=.98, gears=8, rpm=11800, idle=7200, vmax=350),
  'gt3':  dict(m=1350, P=390e3, cda=1.05, cla=2.5, mul=1.60, mux=1.50, tr=.95, gears=6, rpm=8500,  idle=5200, vmax=285),
+ 'rtyre': dict(m=800, P=735e3, cda=1.30, cla=5.0, mul=0.98, mux=0.98, tr=.98, gears=8, rpm=11800, idle=7200, vmax=350),  # f1 on road tyres: only the grip changes
  'road': dict(m=1550, P=150e3, cda=0.68, cla=0.0, mul=0.98, mux=0.98, tr=.60, gears=6, rpm=6500,  idle=2800, vmax=240),
 }
 def load(name):

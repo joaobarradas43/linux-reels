@@ -1,0 +1,160 @@
+{
+ "name": "f1-laps-a-road-car",
+ "track": "Zandvoort",
+ "cars": [
+  "f1",
+  "road"
+ ],
+ "look": "coast",
+ "dur": 31.4,
+ "t0": 0,
+ "hud": "",
+ "pass": 1.6,
+ "map": [
+  130,
+  700,
+  160
+ ],
+ "bpm": 118,
+ "root": 43.7,
+ "runners": [
+  {
+   "car": "f1",
+   "livery": "coral",
+   "color": "#ff4f3d"
+  },
+  {
+   "car": "road",
+   "kind": "road",
+   "livery": "road",
+   "color": "#3b9cff"
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "cam": "chase",
+   "follow": 1,
+   "t": -1.6,
+   "y": 1.9,
+   "z": -7.5
+  },
+  {
+   "at": 3.8,
+   "cam": "onboard",
+   "t": 11
+  },
+  {
+   "at": 8.2,
+   "cam": "front",
+   "follow": 1,
+   "t": 26.5,
+   "x": 1.9,
+   "y": 1.2,
+   "z": 8.5,
+   "fov": 48
+  },
+  {
+   "at": 11.8,
+   "cam": "chase",
+   "t": 69.6,
+   "y": 1.5,
+   "z": -6.8
+  },
+  {
+   "at": 16,
+   "cam": "heli",
+   "follow": 1,
+   "t": 117,
+   "y": 8,
+   "z": -13,
+   "x": 4,
+   "ahead": 12
+  },
+  {
+   "at": 19.6,
+   "cam": "onboard",
+   "t": 144.4
+  },
+  {
+   "at": 28.1,
+   "cam": "front",
+   "t": 152.9,
+   "x": 1.5,
+   "y": 1.5,
+   "z": 7.5,
+   "fov": 52
+  }
+ ],
+ "hud2": [
+  {
+   "k": "clock",
+   "at": 0,
+   "to": 28.1,
+   "y": 215
+  },
+  {
+   "k": "lead",
+   "at": 3.8,
+   "to": 16,
+   "y": 560
+  },
+  {
+   "k": "lead",
+   "left": 1,
+   "at": 16,
+   "to": 28.1,
+   "y": 560
+  }
+ ],
+ "captions": [
+  {
+   "at": 0,
+   "to": 3.6,
+   "lines": [
+    "How long until F1",
+    "*laps* a road car?"
+   ]
+  },
+  {
+   "at": 4,
+   "to": 8,
+   "lines": [
+    "Both took a",
+    "*flying start*"
+   ]
+  },
+  {
+   "at": 8.4,
+   "to": 11.6,
+   "lines": [
+    "A road car corners",
+    "at about *1 g*"
+   ]
+  },
+  {
+   "at": 12.2,
+   "to": 15.8,
+   "lines": [
+    "F1 laps in *1:11.6*",
+    "Road car: *54%* done"
+   ]
+  },
+  {
+   "at": 19.8,
+   "to": 23.2,
+   "lines": [
+    "One lap behind",
+    "and closing in"
+   ]
+  },
+  {
+   "at": 28.1,
+   "to": 31.4,
+   "lines": [
+    "Lapped in",
+    "*2:31.8*"
+   ]
+  }
+ ]
+}
