@@ -1,7 +1,0 @@
-{
- "topic": "disk full after deleting an open file (lsof +L1)",
- "title": "Deleted a huge log, but the disk is still full?",
- "file": "2026-12-30-disk-still-full.mp4",
- "url": "https://raw.githubusercontent.com/joaobarradas43/linux-reels/media/2026-12-30-disk-still-full.mp4",
- "description": "You deleted a huge log file, and the disk is still full.\n\nDeleting only removes the file's name. The data stays on disk while a running program still has the file open.\n\n1. Find deleted files that are still open:\nsudo lsof +L1\n\n2. Restart the service that holds the file (\"app\" is an example name):\nsudo systemctl restart app\n\n3. Check the free space:\ndf -h\n\nWarning: a restart interrupts the service and can drop active connections, so pick a quiet moment.\n\n#linux #sysadmin #linuxtips #devops #homelab"
-}
