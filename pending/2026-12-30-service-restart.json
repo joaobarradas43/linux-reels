@@ -1,0 +1,7 @@
+{
+ "topic": "systemd services that restart themselves",
+ "title": "Your app crashed at 3 AM. Let systemd fix it",
+ "file": "2026-12-30-service-restart.mp4",
+ "url": "https://raw.githubusercontent.com/joaobarradas43/linux-reels/media-tarde/2026-12-30-service-restart.mp4",
+ "description": "Your app crashed at 3 AM, and nobody was awake.\n\nBy default, systemd does not restart a crashed service (Restart=no), although many packaged services set their own value.\n\n1. Open an override for your service (\"app\" is an example name):\nsudo systemctl edit app\n\n2. Add these lines:\n[Service]\nRestart=on-failure\nRestartSec=5s\n\n3. Find out why it fell:\nsystemctl status app\n\nGood to know: if you stop it with systemctl stop, it stays stopped.\n\nWarning: with a 5 second wait, the default limit of 5 starts in 10 seconds is never reached, so it retries forever. A restart hides the bug, it does not fix it. Read the log.\n\n#linux #systemd #sysadmin #devops #homelab"
+}
