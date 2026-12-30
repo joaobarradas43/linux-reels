@@ -6,4 +6,4 @@ date,topic,title,youtube_url,publish_at
 2026-12-29,sudo instead of root,Stop working as root. Use sudo instead,https://www.youtube.com/watch?v=0eYMT5HWSPQ,2026-12-29 21:30
 2026-12-29,selinux labels,SELinux blocked your site? Don't turn it off,https://www.youtube.com/watch?v=xk-kPV2MAQw,2026-12-29 14:45
 2026-12-30,disk full after deleting an open file (lsof +L1),"Deleted a huge log, but the disk is still full?",https://youtube.com/shorts/WtyMoaFqqJQ,2026-12-30 12:30
-2026-12-30,hash is not encryption,Your password should not be encrypted,,pending
+2026-12-30,hash is not encryption,Your password should not be encrypted,https://youtube.com/shorts/NnVd-mmzpYU,2026-12-30 15:30
