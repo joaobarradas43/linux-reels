@@ -1,7 +1,0 @@
-{
- "topic": "how DNS works",
- "title": "You moved your site. Visitors still see the old one",
- "file": "2026-12-30-dns-timer.mp4",
- "url": "https://raw.githubusercontent.com/joaobarradas43/linux-reels/media-tarde/2026-12-30-dns-timer.mp4",
- "description": "You moved your website, but some visitors still land on the old one.\n\nDNS answers are kept as copies, each with a timer called the TTL. Until it runs out, a resolver can keep giving the old address.\n\nSee the seconds left (the number before IN A):\ndig example.com\n\nFollow the trip from the root servers down:\ndig +trace example.com\n\nMoving soon? Lower the TTL at your DNS provider at least one full old TTL before the change, then raise it again afterwards.\n\nWarning: keep the old server running until the old TTL has passed, or some visitors will find nothing there.\n\nexample.com and 192.0.2.10 are documentation examples.\n\n#dns #linux #networking #sysadmin #webdev"
-}
