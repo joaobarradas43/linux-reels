@@ -1,0 +1,7 @@
+{
+ "topic": "backups 3-2-1 and testing the restore",
+ "title": "Your backup ran every night. And it's empty",
+ "file": "2026-12-31-backup-restore.mp4",
+ "description": "Your backup ran every night. Today you need it, and it's empty. A backup you never tested is only a hope.\n\n3 copies of your data (the original counts as one)\n2 kinds of storage\n1 copy somewhere else\n\nThen test the restore. Example with restic, once your repository and password are set up:\n\n1. Restore into a new, empty folder:\nrestic restore latest --target ~/test\n\n2. Compare it with the original (no output = same):\ndiff -r ~/docs ~/test$HOME/docs\n(files you changed since the last backup will show up here)\n\nWarning: never restore on top of your real files to test. By default, restic overwrites files that already exist in the target.\n\n#linux #backup #sysadmin #homelab #cybersecurity",
+ "url": "https://raw.githubusercontent.com/joaobarradas43/linux-reels/media/2026-12-31-backup-restore.mp4"
+}
