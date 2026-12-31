@@ -1,0 +1,157 @@
+{
+ "name": "f1-hockenheim-onboard",
+ "track": "Hockenheim",
+ "cars": [
+  "f1"
+ ],
+ "look": "day",
+ "dur": 36.4,
+ "t0": 0,
+ "hud": "onboard",
+ "map": [
+  140,
+  640,
+  170
+ ],
+ "bpm": 150,
+ "beat": "break",
+ "root": 43.7,
+ "lookTweak": {
+  "grass": "#6b8a35",
+  "tree": [
+   "#b5651d",
+   "#c98a2b",
+   "#7d7a2c",
+   "#8f3f1f"
+  ],
+  "trees": 0.55,
+  "treeRows": 3,
+  "barrier": "#15357a",
+  "boardFg": [
+   "#ffffff",
+   "#ffe14a"
+  ],
+  "kerb": [
+   "#1b3fd6",
+   "#f4f2ec"
+  ],
+  "hills": 120,
+  "sun": [
+   -0.6,
+   0.4,
+   0.3
+  ],
+  "sunC": "#ffe9c4"
+ },
+ "runners": [
+  {
+   "car": "f1",
+   "livery": "mint",
+   "color": "#ffe14a",
+   "paint": {
+    "body": "#1b3fd6",
+    "accent": "#ffe14a",
+    "helmet": "#f4efe4",
+    "num": "64",
+    "band": "#ffffff"
+   }
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "cam": "onboard",
+   "t": 22.5
+  },
+  {
+   "at": 10.6,
+   "cam": "side",
+   "t": 33.1,
+   "x": -8,
+   "y": 1.0,
+   "z": 1,
+   "fov": 52,
+   "plate": 1400
+  },
+  {
+   "at": 13.6,
+   "cam": "onboard",
+   "t": 36.1
+  },
+  {
+   "at": 25.2,
+   "cam": "front",
+   "t": 64.6,
+   "x": -1.8,
+   "y": 0.8,
+   "z": 7.5,
+   "fov": 48,
+   "plate": 1400
+  },
+  {
+   "at": 28.6,
+   "cam": "onboard",
+   "t": 68.0
+  }
+ ],
+ "hud2": [
+  {
+   "k": "clock",
+   "at": 0,
+   "to": 34.0,
+   "y": 215
+  }
+ ],
+ "captions": [
+  {
+   "at": 0,
+   "to": 2.6,
+   "lines": [
+    "F1 hasn't raced here",
+    "since *2019*"
+   ]
+  },
+  {
+   "at": 3,
+   "to": 5.6,
+   "lines": [
+    "Parabolika:",
+    "*flat out*"
+   ]
+  },
+  {
+   "at": 7.2,
+   "to": 9.8,
+   "lines": [
+    "Hairpin",
+    "*45* km/h"
+   ],
+   "z": 70
+  },
+  {
+   "at": 19.0,
+   "to": 21.6,
+   "lines": [
+    "Tight left",
+    "*69* km/h"
+   ],
+   "z": 70
+  },
+  {
+   "at": 25.4,
+   "to": 28.0,
+   "lines": [
+    "Into the",
+    "*stadium section*"
+   ]
+  },
+  {
+   "at": 34.05,
+   "to": 36.4,
+   "lines": [
+    "Simulated lap",
+    "*1:13.4*"
+   ]
+  }
+ ]
+}

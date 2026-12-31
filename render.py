@@ -8,7 +8,7 @@ D = json.load(open(f'{d}/data.json')); V = json.load(open(f'{d}/video.json')); D
 subprocess.run([f'{w}/node_modules/.bin/esbuild', f'{here}/main.js', '--bundle', '--log-level=error', f'--alias:three={w}/node_modules/three', f'--outfile={b}/{tag}.js'], check=True)
 open(f'{b}/{tag}.html', 'w').write(f'<!doctype html><meta charset=utf-8><style>html,body{{margin:0;background:#000;overflow:hidden}}canvas{{display:block}}</style><script>window.DATA={json.dumps(D)}</script><body><script src={tag}.js></script>')
 with sync_playwright() as p:
-    br = p.chromium.launch(args=['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']); pg = br.new_page(viewport=dict(width=1080, height=1920)); pg.set_default_timeout(180000)
+    br = p.chromium.launch(executable_path=next((q for q in [os.environ.get('CHROME', '/opt/pw-browsers/chromium')] if os.path.exists(q)), None), args=['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']); pg = br.new_page(viewport=dict(width=1080, height=1920)); pg.set_default_timeout(180000)
     pg.on('pageerror', lambda e: print('PAGE ERROR', e)); pg.on('console', lambda q: q.type == 'error' and print(q.text[:1500]))
     pg.goto(f'file://{b}/{tag}.html'); pg.wait_for_function('window.ready', timeout=180000)
     shot = lambda t: (pg.evaluate(f'draw({t})'), pg.screenshot(type='jpeg', quality=92))[1]

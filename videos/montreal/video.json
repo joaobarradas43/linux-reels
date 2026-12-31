@@ -1,0 +1,201 @@
+{
+ "name": "f1-half-power",
+ "track": "Montreal",
+ "cars": [
+  "f1",
+  "half",
+  "gt3"
+ ],
+ "look": "sunset",
+ "dur": 28.0,
+ "t0": 0,
+ "hud": "duel",
+ "duelY": 560,
+ "pass": 1.6,
+ "bpm": 134,
+ "root": 38.9,
+ "lookTweak": {
+  "grass": "#4f7038",
+  "barrier": "#0f4a52",
+  "kerb": [
+   "#13a08c",
+   "#f6ead6"
+  ],
+  "sky": [
+   "#2b5a8e",
+   "#e6a07a",
+   "#ffd9a6"
+  ],
+  "hills": 160,
+  "hill": "#6d7f8c"
+ },
+ "runners": [
+  {
+   "car": "f1",
+   "livery": "mint",
+   "color": "#ff7a4a",
+   "label": "FULL POWER",
+   "paint": {
+    "body": "#f4efe4",
+    "accent": "#e2452f",
+    "num": "10"
+   }
+  },
+  {
+   "car": "half",
+   "livery": "mint",
+   "color": "#5fe0c0",
+   "label": "HALF POWER",
+   "paint": {
+    "body": "#123c44",
+    "accent": "#5fe0c0",
+    "num": "05",
+    "helmet": "#f4efe4"
+   }
+  },
+  {
+   "car": "gt3",
+   "kind": "gt",
+   "livery": "gt",
+   "color": "#ffd23a",
+   "label": "GT3",
+   "paint": {
+    "body": "#ffd23a",
+    "accent": "#22262e",
+    "num": "88"
+   }
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "cam": "chase",
+   "follow": 1,
+   "t": 46.9,
+   "sync": 2660,
+   "pair": [
+    0,
+    1
+   ],
+   "y": 3.1,
+   "z": -11.5,
+   "x": 1.5,
+   "lx": 1.5
+  },
+  {
+   "at": 5.8,
+   "cam": "heli",
+   "follow": 1,
+   "t": 52.7,
+   "sync": 2660,
+   "pair": [
+    0,
+    1
+   ],
+   "y": 10,
+   "z": -17,
+   "x": 5,
+   "ahead": 22
+  },
+  {
+   "at": 11.2,
+   "cam": "front",
+   "follow": 1,
+   "t": 21.6,
+   "sync": 1236,
+   "pair": [
+    0,
+    1
+   ],
+   "x": 1.6,
+   "y": 2.0,
+   "z": 12.5,
+   "fov": 54,
+   "lx": 1.6
+  },
+  {
+   "at": 16.4,
+   "cam": "onboard",
+   "follow": 1,
+   "t": 40.6,
+   "sync": 1984,
+   "pair": [
+    0,
+    1
+   ]
+  },
+  {
+   "at": 20.6,
+   "cam": "chase",
+   "follow": 2,
+   "t": 46.9,
+   "sync": 2660,
+   "pair": [
+    1,
+    2
+   ],
+   "y": 3.0,
+   "z": -12,
+   "x": 1.2,
+   "lx": 1.2
+  }
+ ],
+ "captions": [
+  {
+   "at": 0,
+   "to": 3.2,
+   "lines": [
+    "What if F1 lost",
+    "*half its power*?"
+   ]
+  },
+  {
+   "at": 3.5,
+   "to": 5.7,
+   "lines": [
+    "About *1,000* hp",
+    "vs *500* hp"
+   ]
+  },
+  {
+   "at": 6.1,
+   "to": 11.1,
+   "lines": [
+    "Top speed:",
+    "*346* vs *275* km/h"
+   ]
+  },
+  {
+   "at": 11.5,
+   "to": 15.2,
+   "lines": [
+    "Slow corners:",
+    "*same speed*"
+   ]
+  },
+  {
+   "at": 16.7,
+   "to": 20.5,
+   "lines": [
+    "One lap in Montreal:",
+    "*9.0 s* slower"
+   ]
+  },
+  {
+   "at": 20.9,
+   "to": 24.2,
+   "lines": [
+    "Now against a GT3",
+    "with *more* power"
+   ]
+  },
+  {
+   "at": 24.4,
+   "to": 28,
+   "lines": [
+    "Half-power F1 laps",
+    "*13.5 s* faster"
+   ]
+  }
+ ]
+}

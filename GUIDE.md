@@ -27,3 +27,7 @@ If the page says "nao tem autorizacao": Mudar de conta, pick Ghost Lap, then ope
 Time field in Agendar: cmd+a does not select there. Click once, End, Backspace x8, type HH:MM, Return, then check the screenshot.
 Date field opens on tomorrow: click it and pick today.
 The Mudar de conta button opens a new tab that the pane blocks: navigate to https://www.youtube.com/channel_switcher instead.
+
+Added 2026-12-31: shot.pair [a,b] shows two of three runners side by side (use sync and pass; the duel hud follows the pair); shot.lx moves the point the chase and front cameras look at; V.hold keeps a delayed runner's map dot on the start line; hide the delayed car in shots before its start; car half = F1 with half the power. Flat layers (ground, run-off, asphalt, lines, kerbs) are painted by renderOrder without depth: this fixed grass patches covering the track in heli shots.
+render.py uses /opt/pw-browsers/chromium (or $CHROME). About 1.3 s per frame with 4 parts at once.
+Sepang: do not say F1 left in 2017. News in July 2026 announced a race there for October 2026; check first. pt-1972 (Estoril) misses the slow chicane, its lap time is too fast.

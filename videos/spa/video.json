@@ -1,0 +1,179 @@
+{
+ "name": "road-car-95s-head-start-spa",
+ "track": "Spa",
+ "cars": [
+  "f1",
+  "road"
+ ],
+ "look": "overcast",
+ "dur": 31.2,
+ "t0": 0,
+ "hud": "",
+ "pass": 1.6,
+ "map": [
+  150,
+  760,
+  190
+ ],
+ "bpm": 112,
+ "beat": "half",
+ "root": 46.2,
+ "lookTweak": {
+  "barrier": "#1f4d3a",
+  "kerb": [
+   "#d8301f",
+   "#f6d23a"
+  ],
+  "exp": 1.0
+ },
+ "runners": [
+  {
+   "car": "f1",
+   "livery": "coral",
+   "color": "#ff5fa2",
+   "paint": {
+    "body": "#101318",
+    "accent": "#ff5fa2",
+    "helmet": "#ffe14a",
+    "num": "95"
+   },
+   "delay": 95
+  },
+  {
+   "car": "road",
+   "kind": "road",
+   "livery": "road",
+   "color": "#ffd23a",
+   "paint": {
+    "body": "#e0a800",
+    "accent": "#1c1c1c"
+   }
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "cam": "front",
+   "follow": 1,
+   "t": 9.2,
+   "x": -2.4,
+   "y": 1.1,
+   "z": 7.2,
+   "fov": 50,
+   "hide": [
+    0
+   ]
+  },
+  {
+   "at": 4,
+   "cam": "heli",
+   "follow": 1,
+   "t": 57.5,
+   "y": 9,
+   "z": -14,
+   "x": -5,
+   "ahead": 12,
+   "hide": [
+    0
+   ]
+  },
+  {
+   "at": 8,
+   "cam": "chase",
+   "t": 95.2,
+   "y": 1.4,
+   "z": -6.2
+  },
+  {
+   "at": 12.4,
+   "cam": "onboard",
+   "t": 126
+  },
+  {
+   "at": 17,
+   "cam": "side",
+   "follow": 0,
+   "t": 150,
+   "x": 9,
+   "y": 1.2,
+   "z": 0,
+   "fov": 50
+  },
+  {
+   "at": 20.4,
+   "cam": "front",
+   "follow": 1,
+   "t": 184.2,
+   "x": 1.2,
+   "y": 2.6,
+   "z": 8.5,
+   "fov": 40
+  }
+ ],
+ "hud2": [
+  {
+   "k": "gap",
+   "at": 8,
+   "to": 20.39,
+   "y": 600
+  },
+  {
+   "k": "gap",
+   "at": 20.4,
+   "to": 28.85,
+   "y": 1370
+  }
+ ],
+ "captions": [
+  {
+   "at": 0,
+   "to": 3.8,
+   "lines": [
+    "Road car gets a",
+    "*95 second* head start"
+   ]
+  },
+  {
+   "at": 4.2,
+   "to": 7.8,
+   "lines": [
+    "The F1 car is",
+    "*still waiting*"
+   ]
+  },
+  {
+   "at": 8.2,
+   "to": 12.2,
+   "lines": [
+    "F1 starts. Road car:",
+    "*49%* of the lap done"
+   ]
+  },
+  {
+   "at": 12.6,
+   "to": 16.7,
+   "lines": [
+    "F1 corners at up to",
+    "*7 g*"
+   ]
+  },
+  {
+   "at": 17.2,
+   "to": 20.2,
+   "lines": [
+    "Who gets there",
+    "*first*?"
+   ]
+  },
+  {
+   "at": 28.9,
+   "to": 31.2,
+   "lines": [
+    "Road car wins by",
+    "*1.6 seconds*"
+   ],
+   "y": 1340
+  }
+ ],
+ "hold": 1
+}
