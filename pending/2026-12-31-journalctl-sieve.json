@@ -1,0 +1,7 @@
+{
+ "topic": "journalctl to find the error",
+ "title": "Your log is a mountain. journalctl is the sieve",
+ "file": "2026-12-31-journalctl-sieve.mp4",
+ "url": "https://raw.githubusercontent.com/joaobarradas43/linux-reels/media-tarde/2026-12-31-journalctl-sieve.mp4",
+ "description": "Your site is down, and the log is a mountain. Don't scroll. Sift.\n\njournalctl reads the systemd journal, and each option filters it further:\n\njournalctl -u web --since \"1 hour ago\" -p err\n\n-u web: one service (\"web\" is an example name)\n--since \"1 hour ago\": only recent entries\n-p err: errors or worse\n\nThen drop -p and read the lines just before the failure:\n\njournalctl -u web --since \"1 hour ago\"\n\nWhy drop it? What a service prints to its output is stored as \"info\" by default, so -p err can hide the real cause.\n\nCan't see the system logs? Use sudo, or an account in the systemd-journal group. These commands only read, they change nothing.\n\n#linux #sysadmin #systemd #devops #linuxtips"
+}
