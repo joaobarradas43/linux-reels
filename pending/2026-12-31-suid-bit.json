@@ -1,7 +1,0 @@
-{
- "topic": "the SUID bit",
- "title": "These programs run as root, whoever starts them",
- "file": "2026-12-31-suid-bit.mp4",
- "description": "Some programs run as root, no matter who starts them. That is the SUID bit: the program borrows the power of the file's owner, and here the owner is root.\n\npasswd needs it, because only root can write in /etc/shadow. On the wrong program, it could let any user take over your server.\n\n1. See the s where the x should be:\nls -l /usr/bin/passwd\n\n2. List every SUID file on this filesystem:\nsudo find / -xdev -perm -4000\n(-xdev skips other mounted filesystems: run it again on those, for example /home)\n\n3. Remove the bit from a program that should not have it (\"/opt/old-tool\" is an example):\nsudo chmod u-s /opt/old-tool\n\nWarning: look a program up before you change it. passwd, su and sudo need the bit. Without it, users can lose the ability to change passwords or become root.\n\n#linux #cybersecurity #sysadmin #linuxtips #homelab",
- "url": "https://raw.githubusercontent.com/joaobarradas43/linux-reels/media/2026-12-31-suid-bit.mp4"
-}
