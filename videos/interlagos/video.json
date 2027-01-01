@@ -1,0 +1,272 @@
+{
+ "name": "three-cars-one-finish-interlagos",
+ "track": "SaoPaulo",
+ "cars": [
+  "f1",
+  "gt3",
+  "road"
+ ],
+ "look": "day",
+ "dur": 38.0,
+ "t0": 0,
+ "hud": "",
+ "hold": 1,
+ "bpm": 140,
+ "beat": "break",
+ "root": 41.2,
+ "lookTweak": {
+  "grass": "#4f9a3c",
+  "barrier": "#f0c419",
+  "boardFg": [
+   "#14351f",
+   "#1b2a6b"
+  ],
+  "kerb": [
+   "#1e8a4c",
+   "#ffe14a"
+  ],
+  "trees": 0.5,
+  "tree": [
+   "#2f7a2c",
+   "#4b9a3a",
+   "#1f5f2a",
+   "#7ab03c"
+  ],
+  "hills": 200
+ },
+ "runners": [
+  {
+   "car": "f1",
+   "livery": "mint",
+   "color": "#3ddc84",
+   "label": "F1",
+   "delay": 59,
+   "paint": {
+    "body": "#12633a",
+    "accent": "#ffe14a",
+    "helmet": "#ffffff",
+    "num": "59"
+   }
+  },
+  {
+   "car": "gt3",
+   "kind": "gt",
+   "livery": "gt",
+   "color": "#ff7a4a",
+   "label": "GT3",
+   "delay": 36,
+   "paint": {
+    "body": "#e4502e",
+    "accent": "#15171d",
+    "num": "36"
+   }
+  },
+  {
+   "car": "road",
+   "kind": "road",
+   "livery": "road",
+   "color": "#8fd0ff",
+   "label": "ROAD CAR",
+   "paint": {
+    "body": "#dfe8f0",
+    "accent": "#16324f"
+   }
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "cam": "front",
+   "follow": 2,
+   "t": 1.0,
+   "x": 1.9,
+   "y": 1.1,
+   "z": 7,
+   "fov": 52,
+   "hide": [
+    0,
+    1
+   ]
+  },
+  {
+   "at": 3.8,
+   "cam": "chase",
+   "follow": 1,
+   "t": 36.4,
+   "x": 0.5,
+   "y": 1.9,
+   "z": -8.5,
+   "hide": [
+    0
+   ],
+   "lx": 0.5
+  },
+  {
+   "at": 7.6,
+   "cam": "onboard",
+   "follow": 0,
+   "t": 59.3
+  },
+  {
+   "at": 12.4,
+   "cam": "front",
+   "follow": 1,
+   "t": 98.5,
+   "x": -1.6,
+   "y": 1.2,
+   "z": 8.5,
+   "fov": 56
+  },
+  {
+   "at": 15.8,
+   "cam": "onboard",
+   "follow": 0,
+   "t": 107.5
+  },
+  {
+   "at": 20.4,
+   "cam": "heli",
+   "follow": 2,
+   "t": 116.5,
+   "y": 8,
+   "z": -15,
+   "x": 4,
+   "ahead": 14
+  },
+  {
+   "at": 24.2,
+   "cam": "onboard",
+   "follow": 0,
+   "t": 121.2,
+   "lanes": [
+    0,
+    3.1,
+    -3.1
+   ]
+  },
+  {
+   "at": 28.2,
+   "cam": "fixed",
+   "follow": 0,
+   "t": 125.2,
+   "at_s": 24,
+   "off": 0,
+   "y": 4.6,
+   "look_s": -14,
+   "fov": 44,
+   "rate": 1,
+   "lanes": [
+    0,
+    3.1,
+    -3.1
+   ]
+  },
+  {
+   "at": 28.9,
+   "cam": "fixed",
+   "follow": 0,
+   "t": 125.9,
+   "at_s": 24,
+   "off": 0,
+   "y": 4.6,
+   "look_s": -14,
+   "fov": 44,
+   "rate": 0.22,
+   "lanes": [
+    0,
+    3.1,
+    -3.1
+   ]
+  },
+  {
+   "at": 34.4,
+   "cam": "front",
+   "follow": 0,
+   "t": 127.25,
+   "x": 1.0,
+   "y": 2.2,
+   "z": 8.5,
+   "fov": 52,
+   "lanes": [
+    0,
+    3.1,
+    -3.1
+   ],
+   "rate": 0.6
+  }
+ ],
+ "hud2": [
+  {
+   "k": "togo",
+   "at": 0,
+   "to": 34.4,
+   "y": 1290
+  }
+ ],
+ "captions": [
+  {
+   "at": 0,
+   "to": 3.6,
+   "lines": [
+    "Three cars. One lap.",
+    "*One* finish line."
+   ]
+  },
+  {
+   "at": 4,
+   "to": 7.4,
+   "lines": [
+    "GT3 starts",
+    "*36 seconds* later"
+   ]
+  },
+  {
+   "at": 7.8,
+   "to": 12.2,
+   "lines": [
+    "F1 starts",
+    "*59 seconds* later"
+   ]
+  },
+  {
+   "at": 12.6,
+   "to": 15.6,
+   "lines": [
+    "GT3 is still",
+    "*ahead of the F1*"
+   ]
+  },
+  {
+   "at": 16.0,
+   "to": 20.0,
+   "lines": [
+    "But the F1",
+    "is *closing in*"
+   ]
+  },
+  {
+   "at": 20.6,
+   "to": 24,
+   "lines": [
+    "The road car leads.",
+    "*For now*"
+   ]
+  },
+  {
+   "at": 24.4,
+   "to": 26.8,
+   "lines": [
+    "Two cars to pass,",
+    "*5 seconds* to go"
+   ]
+  },
+  {
+   "at": 34.5,
+   "to": 38,
+   "lines": [
+    "F1 beats the GT3",
+    "by *0.04 seconds*"
+   ]
+  }
+ ]
+}

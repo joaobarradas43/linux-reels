@@ -1,0 +1,201 @@
+{
+ "name": "f1-zero-drag",
+ "track": "Catalunya",
+ "cars": [
+  "f1",
+  "nodrag"
+ ],
+ "look": "night",
+ "dur": 30,
+ "t0": 0,
+ "hud": "duel",
+ "duelY": 560,
+ "bpm": 104,
+ "beat": "half",
+ "root": 55,
+ "music": 0.4,
+ "pass": 1.6,
+ "lookTweak": {
+  "kerb": [
+   "#ff3f8e",
+   "#ffffff"
+  ],
+  "barrier": "#321257",
+  "boardFg": [
+   "#ffffff",
+   "#c4ff2e"
+  ],
+  "sky": [
+   "#07051a",
+   "#1a0f3a",
+   "#3b1f56"
+  ],
+  "hill": "#140c28"
+ },
+ "runners": [
+  {
+   "car": "f1",
+   "livery": "coral",
+   "color": "#ff6fae",
+   "label": "NORMAL F1",
+   "paint": {
+    "body": "#efe9dc",
+    "accent": "#7a2fd0",
+    "helmet": "#7a2fd0",
+    "num": "34"
+   }
+  },
+  {
+   "car": "nodrag",
+   "livery": "violet",
+   "color": "#c4ff2e",
+   "label": "ZERO DRAG",
+   "paint": {
+    "body": "#b6f01e",
+    "accent": "#15171d",
+    "helmet": "#15171d",
+    "num": "51"
+   }
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "cam": "chase",
+   "follow": 0,
+   "t": 70.2,
+   "sync": 4073,
+   "x": -1.5,
+   "lx": -1.5,
+   "y": 3.0,
+   "z": -11.5
+  },
+  {
+   "at": 5,
+   "cam": "onboard",
+   "t": 76.4,
+   "sync": 4073,
+   "split": [
+    0,
+    1
+   ]
+  },
+  {
+   "at": 13,
+   "cam": "front",
+   "follow": 1,
+   "t": 8.7,
+   "sync": 839,
+   "x": 1.6,
+   "lx": 1.6,
+   "y": 2.0,
+   "z": 12.5,
+   "fov": 54
+  },
+  {
+   "at": 17.5,
+   "cam": "heli",
+   "follow": 0,
+   "t": 44.6,
+   "sync": 2865,
+   "y": 9,
+   "z": -17,
+   "x": -5,
+   "ahead": 24
+  },
+  {
+   "at": 22,
+   "cam": "onboard",
+   "follow": 1,
+   "t": 25.5,
+   "sync": 1703
+  },
+  {
+   "at": 26,
+   "cam": "front",
+   "follow": 1,
+   "t": 51.3,
+   "sync": 3448,
+   "x": 0.3,
+   "lx": 1.6,
+   "y": 1.1,
+   "z": 12,
+   "fov": 62
+  }
+ ],
+ "hud2": [
+  {
+   "k": "split",
+   "at": 0,
+   "to": 99
+  }
+ ],
+ "captions": [
+  {
+   "at": 0,
+   "to": 3,
+   "lines": [
+    "What if F1 had",
+    "*zero drag*?"
+   ]
+  },
+  {
+   "at": 3.2,
+   "to": 4.9,
+   "lines": [
+    "Same power.",
+    "Same downforce."
+   ]
+  },
+  {
+   "at": 5.3,
+   "to": 9.5,
+   "lines": [
+    "Top speed:",
+    "*348* vs *517* km/h"
+   ],
+   "y": 905
+  },
+  {
+   "at": 9.8,
+   "to": 12.8,
+   "lines": [
+    "Then it brakes",
+    "at *14 g*"
+   ],
+   "y": 905
+  },
+  {
+   "at": 13.3,
+   "to": 15.8,
+   "lines": [
+    "Slow corners:",
+    "*same speed*"
+   ]
+  },
+  {
+   "at": 17.8,
+   "to": 21.8,
+   "lines": [
+    "At 300 km/h, air takes",
+    "*61%* of F1 power"
+   ]
+  },
+  {
+   "at": 22.3,
+   "to": 25.8,
+   "lines": [
+    "Zero drag laps only",
+    "*4.7 s* faster"
+   ]
+  },
+  {
+   "at": 26.3,
+   "to": 30,
+   "lines": [
+    "Every corner still",
+    "needs *grip*"
+   ]
+  }
+ ]
+}

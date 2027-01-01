@@ -7,7 +7,7 @@ d = os.path.abspath(sys.argv[1]); D = json.load(open(f'{d}/data.json')); V = jso
 shots = V['shots']; F = np.zeros(N, int); rt = np.zeros(N); view = np.empty(N, object); dl = np.zeros(N)
 Tof = lambda r, s: np.interp(s, D['cars'][r['car']]['s'], D['cars'][r['car']]['T'])
 for k, s in enumerate(shots):
-    a = int(s['at']*SR); b = int(shots[k+1]['at']*SR) if k+1 < len(shots) else N; F[a:b] = s.get('audio', s.get('follow', 0)); rt[a:b] = V['t0']+(s['t']+t[a:b]-s['at'] if 't' in s else t[a:b]); view[a:b] = s['cam']
+    a = int(s['at']*SR); b = int(shots[k+1]['at']*SR) if k+1 < len(shots) else N; F[a:b] = s.get('audio', s.get('follow', 0)); rt[a:b] = V['t0']+(s['t']+(t[a:b]-s['at'])*s.get('rate', 1) if 't' in s else t[a:b]); view[a:b] = s['cam']
     fo = s.get('audio', s.get('follow', 0))
     if 'sync' in s and fo: dl[a:b] = Tof(V['runners'][0], s['sync'])-Tof(V['runners'][fo], s['sync'])
 def bp(x, lo, hi, o=2): return sosfilt(butter(o, [lo, hi], 'band', fs=SR, output='sos'), x)
@@ -27,7 +27,7 @@ for ri, r in enumerate(V['runners']):
         L = int(.045*SR); q = np.arange(int(.09*SR))/SR; j = min(N, i+L)
         if gr[min(i+1, N-1)] > gr[i]: duck[i:j] *= .25; p = bp(rng.normal(size=len(q)), 120, 900)*np.exp(-q*55)*1.6; z = min(N, i+len(p)); out[i:z] += p[:z-i]*.5*m[i]
         else: p = bp(rng.normal(size=len(q)), 90, 500)*np.exp(-q*40)*2; z = min(N, i+len(p)); out[i:z] += p[:z-i]*.5*m[i]
-    e *= np.convolve(duck, np.ones(200)/200, 'same'); far = np.where((view == 'heli') | (view == 'trackside'), .55, 1.); far = np.convolve(far, np.ones(1440)/1440, 'same')
+    e *= np.convolve(duck, np.ones(200)/200, 'same'); far = np.where((view == 'heli') | (view == 'trackside') | (view == 'fixed'), .55, 1.); far = np.convolve(far, np.ones(1440)/1440, 'same')
     w = bp(noise, 180, 1500)*(v/330)**2*.30; sq = bp(noise, 900, 2600)*np.clip(np.abs(g('glat'))/{'road': 1.0, 'rtyre': 2.2}.get(r['car'], 5)-.45, 0, 1)*(.22 if r['car'] in ('road', 'rtyre') else .10)
     out += m*(e*.55*far+w+sq)
 # beat: soft kick and hat, original, sits under the engine

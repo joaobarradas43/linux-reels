@@ -1,5 +1,5 @@
 # Next topics (three different formats a day, never the same circuit twice in a week)
-Onboard, circuits off the F1 calendar: Estoril, Portimao, Sepang, Kyalami, Watkins Glen, Hockenheim, Nurburgring GP, Mugello, Magny-Cours, Indianapolis, Imola, Paul Ricard, Buenos Aires
-Duels: F1 vs road car at Spa (how big a head start), GT3 vs road car at Suzuka, F1 vs GT3 at Interlagos
-What if: F1 with half the power, F1 at twice the weight, F1 with no drag, double downforce, braking from 300 km/h: F1 vs road car
+Onboard, circuits off the F1 calendar: Estoril, Portimao, Sepang, Kyalami, Watkins Glen, Nurburgring GP, Magny-Cours, Indianapolis, Imola, Paul Ricard, Buenos Aires
+Duels: GT3 vs road car at Suzuka, F1 vs GT3 at Interlagos
+What if: F1 at twice the weight, double downforce, braking from 300 km/h: F1 vs road car
 Before each one: check every historical fact on the web and every number in the simulation output.

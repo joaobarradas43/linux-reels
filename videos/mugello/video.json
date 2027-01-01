@@ -1,0 +1,171 @@
+{
+ "name": "f1-mugello-onboard",
+ "track": "it-1914",
+ "cars": [
+  "f1"
+ ],
+ "look": "sunset",
+ "dur": 42.4,
+ "t0": 0,
+ "hud": "onboard",
+ "map": [
+  150,
+  650,
+  180
+ ],
+ "bpm": 128,
+ "beat": "four",
+ "root": 49.0,
+ "lookTweak": {
+  "grass": "#7c8040",
+  "pine": true,
+  "tree": [
+   "#2f4a2c",
+   "#3c5630",
+   "#56602f"
+  ],
+  "trees": 0.3,
+  "barrier": "#4a1d2b",
+  "kerb": [
+   "#1f8f5a",
+   "#f6ead6"
+  ],
+  "hills": 620,
+  "hill": "#8b7a86",
+  "sky": [
+   "#4a78b0",
+   "#f0b98a",
+   "#ffe0ae"
+  ],
+  "sun": [
+   0.55,
+   0.3,
+   -0.5
+  ],
+  "exp": 1.15
+ },
+ "runners": [
+  {
+   "car": "f1",
+   "livery": "mint",
+   "color": "#ff8a3c",
+   "paint": {
+    "body": "#0a6f6b",
+    "accent": "#f4e6c8",
+    "helmet": "#ff8a3c",
+    "num": "15",
+    "band": "#ffffff"
+   }
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "cam": "onboard",
+   "t": 4.0
+  },
+  {
+   "at": 13.0,
+   "cam": "chase",
+   "t": 17.0,
+   "x": -1.2,
+   "y": 1.7,
+   "z": -6.8,
+   "plate": 1400
+  },
+  {
+   "at": 17.4,
+   "cam": "onboard",
+   "t": 27.0
+  },
+  {
+   "at": 29.2,
+   "cam": "heli",
+   "t": 61.2,
+   "y": 9,
+   "z": -15,
+   "x": 6,
+   "ahead": 14,
+   "plate": 1400
+  },
+  {
+   "at": 33.0,
+   "cam": "onboard",
+   "t": 65.9
+  }
+ ],
+ "hud2": [
+  {
+   "k": "clock",
+   "at": 0,
+   "to": 40.0,
+   "y": 215
+  }
+ ],
+ "captions": [
+  {
+   "at": 0,
+   "to": 2.8,
+   "lines": [
+    "F1 raced at Mugello",
+    "only *once*: 2020"
+   ]
+  },
+  {
+   "at": 4.2,
+   "to": 7,
+   "lines": [
+    "Slowest corner:",
+    "*125* km/h"
+   ]
+  },
+  {
+   "at": 13.3,
+   "to": 16.8,
+   "lines": [
+    "No hairpins.",
+    "*No slow corners*"
+   ]
+  },
+  {
+   "at": 18.6,
+   "to": 21.6,
+   "lines": [
+    "Casanova-Savelli:",
+    "*269* km/h"
+   ]
+  },
+  {
+   "at": 23.6,
+   "to": 26,
+   "lines": [
+    "Arrabbiata 1:",
+    "*270* km/h"
+   ]
+  },
+  {
+   "at": 26.5,
+   "to": 29,
+   "lines": [
+    "Arrabbiata 2:",
+    "*7.5 g*"
+   ]
+  },
+  {
+   "at": 29.6,
+   "to": 32.8,
+   "lines": [
+    "Last corner:",
+    "*160* km/h"
+   ]
+  },
+  {
+   "at": 40.05,
+   "to": 42.4,
+   "lines": [
+    "Simulated lap",
+    "*1:12.9*"
+   ]
+  }
+ ]
+}
