@@ -1,0 +1,163 @@
+{
+ "name": "f1-kyalami-onboard",
+ "track": "za-1961",
+ "cars": [
+  "f1"
+ ],
+ "look": "dawn",
+ "dur": 47.2,
+ "t0": 0,
+ "hud": "onboard",
+ "map": [
+  150,
+  650,
+  175
+ ],
+ "bpm": 146,
+ "beat": "break",
+ "root": 38.9,
+ "lookTweak": {
+  "grass": "#a8924a",
+  "tree": [
+   "#6f7a35",
+   "#8a8a3e",
+   "#5d6b30",
+   "#9a7b3a"
+  ],
+  "trees": 0.22,
+  "runoff": "#a5673f",
+  "barrier": "#1c4f8f",
+  "boardFg": [
+   "#ffffff",
+   "#ffcf3a"
+  ],
+  "kerb": [
+   "#e8482f",
+   "#ffffff"
+  ],
+  "hills": 300,
+  "hill": "#b08f86",
+  "sky": [
+   "#4f9bd6",
+   "#f2c9a0",
+   "#ffe2b0"
+  ],
+  "exp": 1.05
+ },
+ "runners": [
+  {
+   "car": "f1",
+   "livery": "mint",
+   "color": "#ffcf3a",
+   "paint": {
+    "body": "#7a1f3d",
+    "accent": "#f6d9a0",
+    "helmet": "#14356b",
+    "num": "93",
+    "band": "#ffffff"
+   }
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "cam": "onboard",
+   "t": 5
+  },
+  {
+   "at": 12,
+   "cam": "side",
+   "t": 25,
+   "x": 7.8,
+   "y": 1.1,
+   "z": 0.6,
+   "fov": 66,
+   "plate": 1400
+  },
+  {
+   "at": 16.5,
+   "cam": "onboard",
+   "t": 39
+  },
+  {
+   "at": 33,
+   "cam": "chase",
+   "t": 58.5,
+   "x": 1.0,
+   "y": 2.3,
+   "z": -7.5,
+   "plate": 1400
+  },
+  {
+   "at": 37,
+   "cam": "onboard",
+   "t": 62.5
+  }
+ ],
+ "hud2": [
+  {
+   "k": "clock",
+   "at": 0,
+   "to": 44.8,
+   "y": 215
+  }
+ ],
+ "captions": [
+  {
+   "at": 0,
+   "to": 2.8,
+   "lines": [
+    "Africa's last F1 race:",
+    "Kyalami, *1993*"
+   ]
+  },
+  {
+   "at": 3.2,
+   "to": 5.8,
+   "lines": [
+    "Slowest corner:",
+    "*76* km/h"
+   ]
+  },
+  {
+   "at": 12.3,
+   "to": 16.2,
+   "lines": [
+    "From *337* km/h",
+    "down to *136*"
+   ]
+  },
+  {
+   "at": 17.0,
+   "to": 19.8,
+   "lines": [
+    "Hard on the brakes:",
+    "*93* km/h"
+   ]
+  },
+  {
+   "at": 25.5,
+   "to": 29.0,
+   "lines": [
+    "Flat out again:",
+    "*333* km/h"
+   ]
+  },
+  {
+   "at": 33.3,
+   "to": 36.8,
+   "lines": [
+    "Almost back",
+    "to the line"
+   ]
+  },
+  {
+   "at": 44.85,
+   "to": 47.2,
+   "lines": [
+    "Simulated lap",
+    "*1:10.3*"
+   ]
+  }
+ ]
+}

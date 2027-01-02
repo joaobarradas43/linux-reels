@@ -16,13 +16,19 @@ noise = rng.normal(size=N); out = np.zeros(N)
 for ri, r in enumerate(V['runners']):
     m = (F == ri).astype(float)
     if m.sum() == 0: continue
-    m = np.convolve(m, np.ones(1440)/1440, 'same'); c = D['cars'][r['car']]; T = np.array(c['T']); lap = T[-1]; x = (rt-dl-r.get('delay', 0)) % lap; g = lambda k: np.interp(x, T[:-1], c[k])
-    rpm = lp(np.interp(x, T[:-1], c['rpm']), 28, 1); rpm[:2000] = rpm[2000]; thr = np.clip(lp(g('thr'), 12, 1), 0, 1); brk = g('brk'); v = g('v')
+    m = np.convolve(m, np.ones(1440)/1440, 'same'); c = D['cars'][r['car']]; T = np.array(c['T']); lap = T[-1]; x = (rt-dl-r.get('delay', 0)) % lap; sl = [(int(s['at']*SR), int(shots[k+1]['at']*SR) if k+1 < len(shots) else N, D['brake'][s['round']][ri]) for k, s in enumerate(shots) if 'round' in s and D['brake'][s['round']][ri]]
+    def g(k):   # telemetry along the video; braking rounds replace the lap data
+        y = np.interp(x, T[:-1], c[k])
+        for a, b, q in sl: z = rt[a:b]; y[a:b] = (z < 0)*.35 if k == 'thr' else (z >= 0)*1. if k == 'brk' else np.interp(z, q['t'], np.array(q['gx'])*.9 if k == 'glat' else q[k])
+        return y
+    rpm = lp(g('rpm'), 28, 1); rpm[:2000] = rpm[2000]; thr = np.clip(lp(g('thr'), 12, 1), 0, 1); brk = g('brk'); v = g('v')
     rd = r['car'] == 'road'; gt = r['car'] == 'gt3' or rd; f0 = rpm/60*(2 if rd else 4 if gt else 3); ph = 2*np.pi*np.cumsum(f0*(1+.004*lp(noise, 30, 1)*8))/SR; e = np.zeros(N)
     for h, a in ([(.25, .45), (.5, .8), (.75, .3), (1, 1), (1.5, .45), (2, .55), (3, .3), (4, .18), (5, .1)] if gt else [(1/3, .35), (.5, .30), (2/3, .22), (1, 1), (1.5, .32), (2, .62), (2.5, .16), (3, .40), (4, .26), (5, .17), (6, .11), (8, .06)]): e += a*np.sin(ph*h+h*1.7)
     e = np.tanh(e*(.55+.9*thr))*(.30+.70*thr); dark = lp(e, 1500); e = dark+(e-dark)*(.25+.75*thr); e = e+.22*bp(noise, 250, 2600)*e*1.4
     if not gt: e += .05*np.sin(2*np.pi*np.cumsum(2200+rpm*.42)/SR)*(.3+.7*thr)
-    gear = np.interp(x, T[:-1], c['gear']); gr = np.array(c['gear'])[np.minimum(np.searchsorted(T, x, 'right')-1, len(c['gear'])-1)]; ch = np.flatnonzero(np.diff(gr) != 0); duck = np.ones(N)
+    gear = np.interp(x, T[:-1], c['gear']); gr = np.array(c['gear'])[np.minimum(np.searchsorted(T, x, 'right')-1, len(c['gear'])-1)]
+    for a, b, q in sl: gr[a:b] = np.array(q['gear'])[np.clip(np.searchsorted(q['t'], rt[a:b], 'right')-1, 0, len(q['gear'])-1)]
+    ch = np.flatnonzero(np.diff(gr) != 0); duck = np.ones(N)
     for i in ch: # ignition cut on the way up, blip on the way down
         L = int(.045*SR); q = np.arange(int(.09*SR))/SR; j = min(N, i+L)
         if gr[min(i+1, N-1)] > gr[i]: duck[i:j] *= .25; p = bp(rng.normal(size=len(q)), 120, 900)*np.exp(-q*55)*1.6; z = min(N, i+len(p)); out[i:z] += p[:z-i]*.5*m[i]

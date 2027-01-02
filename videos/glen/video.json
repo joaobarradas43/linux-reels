@@ -1,0 +1,208 @@
+{
+ "name": "f1-two-laps-road-car-one",
+ "track": "us-1956",
+ "cars": [
+  "f1",
+  "road"
+ ],
+ "look": "overcast",
+ "dur": 36.0,
+ "t0": 0,
+ "hud": "",
+ "bpm": 122,
+ "beat": "four",
+ "root": 43.7,
+ "pass": 1.6,
+ "lookTweak": {
+  "pine": false,
+  "tree": [
+   "#8f3f1f",
+   "#b5651d",
+   "#4f6b2c",
+   "#7a2f22"
+  ],
+  "grass": "#5b7a3c",
+  "barrier": "#1d2f6f",
+  "kerb": [
+   "#1f56b8",
+   "#f2f2f0"
+  ],
+  "hills": 520
+ },
+ "runners": [
+  {
+   "car": "f1",
+   "livery": "mint",
+   "color": "#ff9a3c",
+   "label": "F1: 2 LAPS",
+   "laps": 2,
+   "paint": {
+    "body": "#4b2a86",
+    "accent": "#ffb35c",
+    "helmet": "#ffffff",
+    "num": "02"
+   }
+  },
+  {
+   "car": "road",
+   "kind": "road",
+   "livery": "road",
+   "color": "#7fd8ff",
+   "label": "ROAD CAR: 1 LAP",
+   "paint": {
+    "body": "#1b2a6b",
+    "accent": "#cfd6e6"
+   }
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "cam": "fixed",
+   "follow": 1,
+   "t": -0.9,
+   "at_s": -16,
+   "off": 0,
+   "y": 2.6,
+   "look_s": 40,
+   "fov": 56,
+   "lanes": [
+    2.7,
+    -2.7
+   ]
+  },
+  {
+   "at": 4.2,
+   "cam": "onboard",
+   "follow": 0,
+   "t": 2.6
+  },
+  {
+   "at": 9,
+   "cam": "chase",
+   "follow": 1,
+   "t": 24,
+   "x": -0.8,
+   "y": 1.7,
+   "z": -7
+  },
+  {
+   "at": 13.4,
+   "cam": "heli",
+   "follow": 0,
+   "t": 68.6,
+   "y": 8,
+   "z": -14,
+   "x": -5,
+   "ahead": 14
+  },
+  {
+   "at": 17.6,
+   "cam": "front",
+   "follow": 1,
+   "t": 98.5,
+   "x": -2.0,
+   "y": 1.0,
+   "z": 7,
+   "fov": 52
+  },
+  {
+   "at": 21.6,
+   "cam": "onboard",
+   "follow": 0,
+   "t": 133.6
+  },
+  {
+   "at": 27.2,
+   "cam": "fixed",
+   "follow": 0,
+   "t": 139.1,
+   "at_s": 24,
+   "off": 0,
+   "y": 4.6,
+   "look_s": -14,
+   "fov": 44,
+   "rate": 0.55,
+   "lanes": [
+    2.7,
+    -2.7
+   ]
+  },
+  {
+   "at": 33.0,
+   "cam": "chase",
+   "follow": 1,
+   "t": 142.2,
+   "x": 1,
+   "y": 2,
+   "z": -8.5
+  }
+ ],
+ "hud2": [
+  {
+   "k": "togo",
+   "at": 0,
+   "to": 33,
+   "y": 1290
+  }
+ ],
+ "captions": [
+  {
+   "at": 0,
+   "to": 4,
+   "lines": [
+    "F1 must do *2 laps*.",
+    "The road car, just *1*"
+   ],
+   "y": 560
+  },
+  {
+   "at": 4.6,
+   "to": 8.6,
+   "lines": [
+    "Same start.",
+    "Who finishes first?"
+   ]
+  },
+  {
+   "at": 9.3,
+   "to": 13,
+   "lines": [
+    "F1 is already",
+    "*twice as far*"
+   ]
+  },
+  {
+   "at": 15.1,
+   "to": 17.4,
+   "lines": [
+    "Lap 1 done. Road car:",
+    "*54%* of the lap"
+   ]
+  },
+  {
+   "at": 17.9,
+   "to": 21.4,
+   "lines": [
+    "Road car:",
+    "*27%* of the lap left"
+   ]
+  },
+  {
+   "at": 21.9,
+   "to": 25.5,
+   "lines": [
+    "Last corners.",
+    "F1 is *catching it*"
+   ]
+  },
+  {
+   "at": 33.2,
+   "to": 36,
+   "lines": [
+    "F1 wins by",
+    "*1.7 seconds*"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "name": "braking-test-f1-gt3-road",
+ "track": "fr-1969",
+ "cars": [
+  "f1",
+  "gt3",
+  "road"
+ ],
+ "look": "coast",
+ "dur": 32.0,
+ "t0": 0,
+ "hud": "",
+ "bpm": 108,
+ "beat": "half",
+ "root": 49,
+ "music": 0.38,
+ "brake": {
+  "s0": 3450,
+  "rounds": [
+   [
+    200,
+    200,
+    200
+   ],
+   [
+    300,
+    null,
+    150
+   ]
+  ]
+ },
+ "marks": [
+  [
+   3450,
+   "",
+   "#ff3b2f"
+  ],
+  [
+   3500,
+   "50 m"
+  ],
+  [
+   3550,
+   "100 m"
+  ],
+  [
+   3600,
+   "150 m"
+  ]
+ ],
+ "lookTweak": {
+  "grass": "#8f9a5a",
+  "runoff": "#5d86c4",
+  "kerb": [
+   "#2447c9",
+   "#ffffff"
+  ],
+  "barrier": "#e9eef5",
+  "boardFg": [
+   "#14356b",
+   "#d8301f"
+  ],
+  "treeRows": 2,
+  "trees": 0.35,
+  "pine": true,
+  "tree": [
+   "#4d6b3a",
+   "#5f7a42",
+   "#3f5a33"
+  ]
+ },
+ "runners": [
+  {
+   "car": "f1",
+   "livery": "mint",
+   "color": "#ff5d8f",
+   "label": "F1",
+   "paint": {
+    "body": "#f2f2f2",
+    "accent": "#ff3b7a",
+    "helmet": "#22262e",
+    "num": "03"
+   }
+  },
+  {
+   "car": "gt3",
+   "kind": "gt",
+   "livery": "gt",
+   "color": "#ffd23a",
+   "label": "GT3",
+   "paint": {
+    "body": "#22262e",
+    "accent": "#ffd23a",
+    "num": "86"
+   }
+  },
+  {
+   "car": "road",
+   "kind": "road",
+   "livery": "road",
+   "color": "#5fe08a",
+   "label": "ROAD CAR",
+   "paint": {
+    "body": "#2f9e5a",
+    "accent": "#10301c"
+   }
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "cam": "front",
+   "follow": 0,
+   "t": -4.2,
+   "round": 0,
+   "lanes": [
+    0,
+    3.1,
+    -3.1
+   ],
+   "x": 0.01,
+   "y": 2.2,
+   "z": 18.5,
+   "fov": 52
+  },
+  {
+   "at": 3.4,
+   "cam": "fixed",
+   "follow": 1,
+   "t": -0.8,
+   "round": 0,
+   "at_s": 3627,
+   "off": 0,
+   "y": 5.5,
+   "look_s": 3535,
+   "fov": 32,
+   "lanes": [
+    0,
+    3.1,
+    -3.1
+   ],
+   "hudY": 520
+  },
+  {
+   "at": 10.2,
+   "cam": "onboard",
+   "follow": 0,
+   "t": -0.9,
+   "round": 0,
+   "lanes": [
+    0,
+    3.1,
+    -3.1
+   ]
+  },
+  {
+   "at": 14,
+   "cam": "front",
+   "follow": 2,
+   "t": 1.6,
+   "round": 0,
+   "lanes": [
+    0,
+    3.1,
+    -3.1
+   ],
+   "x": -1.5,
+   "y": 1.1,
+   "z": 8,
+   "fov": 54
+  },
+  {
+   "at": 19.2,
+   "cam": "chase",
+   "follow": 2,
+   "t": -3.2,
+   "round": 1,
+   "lanes": [
+    1.9,
+    null,
+    -1.9
+   ],
+   "x": 1.9,
+   "lx": 1.9,
+   "y": 2.6,
+   "z": -12,
+   "hide": [
+    1
+   ]
+  },
+  {
+   "at": 22.0,
+   "cam": "fixed",
+   "follow": 0,
+   "t": -0.7,
+   "round": 1,
+   "at_s": 3564,
+   "off": 0,
+   "y": 4.2,
+   "look_s": 3500,
+   "fov": 33,
+   "lanes": [
+    1.9,
+    null,
+    -1.9
+   ],
+   "hudY": 520,
+   "hide": [
+    1
+   ]
+  },
+  {
+   "at": 27.4,
+   "cam": "heli",
+   "follow": 0,
+   "t": 5,
+   "round": 1,
+   "lanes": [
+    1.9,
+    null,
+    -1.9
+   ],
+   "x": -7,
+   "y": 4,
+   "z": 12,
+   "ahead": -1,
+   "hide": [
+    1
+   ]
+  }
+ ],
+ "hud2": [
+  {
+   "k": "brake",
+   "at": 0,
+   "to": 32,
+   "y": 1250
+  }
+ ],
+ "captions": [
+  {
+   "at": 0,
+   "to": 3.2,
+   "lines": [
+    "All three at *200 km/h*.",
+    "Who stops first?"
+   ]
+  },
+  {
+   "at": 3.6,
+   "to": 5.6,
+   "lines": [
+    "*Brake!*"
+   ]
+  },
+  {
+   "at": 6.6,
+   "to": 9.9,
+   "lines": [
+    "F1 stops in",
+    "*55 m*"
+   ]
+  },
+  {
+   "at": 10.5,
+   "to": 13.7,
+   "lines": [
+    "Peak braking:",
+    "*4.2 g*"
+   ]
+  },
+  {
+   "at": 14.3,
+   "to": 18.9,
+   "lines": [
+    "The road car needs",
+    "*152 m*"
+   ]
+  },
+  {
+   "at": 19.5,
+   "to": 21.9,
+   "lines": [
+    "Now F1 from *300*,",
+    "road car from *150*"
+   ]
+  },
+  {
+   "at": 27.5,
+   "to": 32,
+   "lines": [
+    "Twice the speed.",
+    "*3 m* apart"
+   ]
+  }
+ ]
+}
